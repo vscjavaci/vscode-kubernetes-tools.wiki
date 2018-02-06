@@ -1,0 +1,12 @@
+
+1. Launch and debug a spring boot application on minikube. VSCode Command is `Kubernetes: Debug(Launch)`
+- Should have a Dockerfile in the workspace root.
+- In Dockerfile, should contains java debug options in launch command. The format is like `RUN java $JAVA_OPTS -jar xxx.jar` or `RUN java -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=5005,quiet=y -jar xxx.jar`
+
+2. Launch and debug a node application on minikube. VSCode Command is `Kubernetes: Debug(Launch)`
+- Should have a Dockerfile in the workspace root.
+- In Dockerfile, should enable node debug options in launch command. The format is like `RUN node --inspect server.js`
+
+3. Attach debugger to an existing application running on minikube. VSCode Command is `Kubernetes: Debug(Attach)`
+- No explicit requirement. The extension will pop up a dropdown to select debugger type (java or node), then select the target debug pod.
+
