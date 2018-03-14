@@ -9,7 +9,7 @@ Resources: Namespace, Nodes, Deployment, Job, Pod, Service, ConfigMap, Secret
 
 See the PR https://github.com/Azure/vscode-kubernetes-tools/pull/97 about how to use it.
 
-Here is a sample java project is https://github.com/testforstephen/gs-spring-boot-docker/tree/master/complete
+Here is a sample java project: https://github.com/testforstephen/gs-spring-boot-docker/tree/master/complete
 
 ## 3. All `Kubernetes: xxx` commands
 About the usage of these commands, previous test team has listed a table about it, please refer it to test all commands.
